@@ -205,7 +205,7 @@ Performance may vary depending on the train-test split and dataset version.
 ```text
 credit-card-fraud-detection/
 │
-├── credit_data.csv
+├── credit_data.csv (with big size issue i paste dataset url https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)
 ├── credit_card_fraud_detection.py
 ├── requirements.txt
 ├── README.md
