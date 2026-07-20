@@ -27,7 +27,7 @@ st.set_page_config(
 
 
 APP_DIR = Path(__file__).resolve().parent
-DATASET_NAMES = ["credit_data.csv", "creditcard.csv"]
+DATASET_NAMES = ["credit_data.csv", "creditcard.csv", "credit_data.csv.gz", "creditcard.csv.gz"]
 TARGET = "Class"
 FEATURES = ["Time"] + [f"V{i}" for i in range(1, 29)] + ["Amount"]
 
@@ -395,8 +395,6 @@ with st.sidebar:
     uploaded_file = st.file_uploader("Upload credit card CSV", type=["csv"])
     if local_path:
         st.caption(f"Default dataset loaded from `{local_path.name}`.")
-    else:
-        st.caption("Place `credit_data.csv` or `creditcard.csv` beside this app, or upload the CSV.")
 
     st.header("Training")
     test_size = st.slider("Test data size", 0.10, 0.40, 0.20, 0.05)

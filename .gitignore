@@ -5,9 +5,11 @@ venv/
 env/
 .env
 .env.*
-credit_data.csv
 creditcard.csv
+creditcard.csv.gz
+credit_data.csv.gz
 *.csv
+!credit_data.csv
 !sample_transactions.csv
 .DS_Store
 Thumbs.db
